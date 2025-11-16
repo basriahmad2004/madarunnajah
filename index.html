@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MA DARUN NAJAH</title>
+  <link rel="stylesheet" href="styl.css" />
+  <!-- Header dengan logo dan navigasi -->
+  <header>
+    <div class="logo-container">
+      <img src="WhatsApp Image 2025-11-17 at 03.01.52.jpeg" alt="Logo" />
+      <div class="logo-text">
+        <div class="title">MA DARUN NAJAH</div>
+        <div class="subtitle">PP DARUN NAJAH AL-IRFANY</div>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li>
+          <a href="#">Tentang Kami ▾</a>
+          <ul>
+            <li><a href="#">Visi & Misi</a></li>
+            <li><a href="#">Struktur Organisasi</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#">Program ▾</a>
+          <ul>
+            <li><a href="#">Program Ekstra Kurikuler</a></li>
+          </ul>
+        </li>
+        <li>
+          <a href="#">Informasi ▾</a>
+          <ul>
+            <li><a href="#">Berita</a></li>
+            <li><a href="#">Agenda</a></li>
+            <li><a href="#">Pengumuman</a></li>
+          </ul>
+        </li>
+        <li><a href="#">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Slider utama -->
+  <section class="slider">
+    <div class="slide active">
+      <img src="slider-image.jpg" alt="Gedung SMP Integral Luqman Al Hakim" />
+      <img src="WhatsApp Image 2025-11-13 at 14.07.04.jpeg" alt="Gedung SMP Integral Luqman Al Hakim" />
+      <div class="slide-text">
+        <h1>MENJEMPUT TAHUN EMAS</h1>
+        <p>MELAHIRKAN GENERASI CERDAS</p>
+      </div>
+    </div>
+    <!-- Bisa tambah slide lain jika perlu -->
+  </section>
+
+  <!-- Bagian Penerimaan Murid Baru -->
+  <section class="section-penerimaan">
+    <h2>PENERIMAAN MURID BARU MA DARUN NAJAH</h2>
+    <button>Daftar Sekarang</button>
+  </section>
+
+  <!-- Tombol WhatsApp mengambang -->
+  <a href="https://wa.me/6282264501660" target="_blank" class="whatsapp-float" aria-label="Hubungi Admin via WhatsApp">
+    <span class="whatsapp-icon">💬</span> Hubungi Admin ?
+  </a>
+
+  <!-- Script slider otomatis sederhana -->
+  <script>
+    let slides = document.querySelectorAll('.slide');
+    let currentSlide = 0;
+    setInterval(() => {
+      slides[currentSlide].classList.remove('active');
+      currentSlide = (currentSlide + 1) % slides.length;
+      slides[currentSlide].classList.add('active');
+    }, 8000);
+  </script>
+</body>
+</html>
